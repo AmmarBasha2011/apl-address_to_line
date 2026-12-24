@@ -1,0 +1,20 @@
+{
+  "name": "address_to_line",
+  "package": "address-to-line",
+  "version": "1.0.0",
+  "title": "مكتبة address_to_line للغة APL",
+  "description": "مكتبة address_to_line للغة APL. كلمات عربية للغة APL تلف حزمة address_to_line.",
+  "entry": "address_to_line_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "address-to-line"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "address_to_line"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-address_to_line"
+}
